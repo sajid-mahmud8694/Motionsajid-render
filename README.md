@@ -10,7 +10,7 @@ Copy `.env.example` to `.env` (never commit `.env` to Git) and set:
 - `ADMIN_PASSWORD` = your owner password
 - `JWT_SECRET` = any random 64-character secret string (e.g. `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`)
 - `OWNER_NAME` = `Sajid`
-- `OWNER_WHATSAPP` = `+88016502012472`
+- `OWNER_WHATSAPP` = `+8801650201272`
 - `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` (for Vercel cloud production)
 
 ## 2. Run Locally on Windows PC
